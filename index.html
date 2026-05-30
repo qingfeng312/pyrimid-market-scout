@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pyrimid Market Scout</title>
+    <meta
+      name="description"
+      content="Buyer-agent proof that recommends Pyrimid paid products using the live catalog and SDK resolver."
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script type="module" src="./assets/app.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <div class="masthead">
+          <div>
+            <p class="eyebrow">Pyrimid buyer-agent proof</p>
+            <h1>Pyrimid Market Scout</h1>
+          </div>
+          <div class="status" id="status">Loading catalog...</div>
+        </div>
+
+        <form class="search" id="search-form">
+          <label for="need">Buyer need</label>
+          <div class="search-row">
+            <input
+              id="need"
+              name="need"
+              value="paid MCP tool for agent commerce"
+              autocomplete="off"
+            />
+            <button type="submit">Recommend</button>
+          </div>
+        </form>
+
+        <section class="summary-grid" aria-label="Integration metadata">
+          <article>
+            <span>Affiliate ID</span>
+            <strong>qingfeng-pyrimid-scout</strong>
+          </article>
+          <article>
+            <span>Network</span>
+            <strong>Base / USDC / x402</strong>
+          </article>
+          <article>
+            <span>Catalog</span>
+            <strong>pyrimid.ai live API</strong>
+          </article>
+        </section>
+
+        <section>
+          <div class="section-head">
+            <h2>Recommended products</h2>
+            <span id="result-count">0 matches</span>
+          </div>
+          <div class="cards" id="cards" aria-live="polite"></div>
+        </section>
+
+        <section class="proof">
+          <h2>Agent discovery endpoints</h2>
+          <ul>
+            <li><a href="./.well-known/agent.json">.well-known/agent.json</a></li>
+            <li><a href="./.well-known/x402.json">.well-known/x402.json</a></li>
+            <li><a href="./agents.txt">agents.txt</a></li>
+            <li><a href="./llms.txt">llms.txt</a></li>
+          </ul>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

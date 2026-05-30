@@ -1,0 +1,21 @@
+{
+  "name": "Pyrimid Market Scout",
+  "description": "Buyer-agent proof that recommends Pyrimid paid products from the live catalog and includes affiliate-aware x402 routing metadata.",
+  "url": "https://qingfeng312.github.io/pyrimid-market-scout/",
+  "owner": "qingfeng312",
+  "protocols": ["a2a", "x402", "pyrimid"],
+  "catalog_api": "https://pyrimid.ai/api/v1/catalog",
+  "sdk_import": "https://esm.sh/@pyrimid/sdk@0.2.6/resolver?bundle",
+  "affiliate_id": "qingfeng-pyrimid-scout",
+  "payout_wallet_base_usdc": "0xe87b4889baeee4ed60a1b2bfc7b3a6a17bce4ad6",
+  "intents": [
+    "recommend paid API products",
+    "route buyer agents to Pyrimid catalog entries",
+    "show x402 Base USDC purchase metadata",
+    "expose affiliate-aware agent discovery metadata"
+  ],
+  "proof": {
+    "source": "https://github.com/qingfeng312/pyrimid-market-scout",
+    "live_page": "https://qingfeng312.github.io/pyrimid-market-scout/"
+  }
+}

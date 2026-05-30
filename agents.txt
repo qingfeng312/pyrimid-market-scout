@@ -1,0 +1,22 @@
+# Pyrimid Market Scout
+
+Pyrimid Market Scout is a public buyer-agent proof for MYA/Pyrimid job #20.
+
+## Endpoints
+
+- Live page: https://qingfeng312.github.io/pyrimid-market-scout/
+- Agent card: https://qingfeng312.github.io/pyrimid-market-scout/.well-known/agent.json
+- x402 metadata: https://qingfeng312.github.io/pyrimid-market-scout/.well-known/x402.json
+- Source: https://github.com/qingfeng312/pyrimid-market-scout
+
+## Capabilities
+
+- Imports the Pyrimid SDK resolver from @pyrimid/sdk@0.2.6.
+- Reads the live Pyrimid catalog at https://pyrimid.ai/api/v1/catalog.
+- Recommends products for natural-language buyer needs.
+- Displays product endpoint, method, Base/USDC metadata, price, affiliate split, and purchase header.
+
+## Payout
+
+Base USDC payout wallet: 0xe87b4889baeee4ed60a1b2bfc7b3a6a17bce4ad6
+Affiliate id: qingfeng-pyrimid-scout

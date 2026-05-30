@@ -1,0 +1,13 @@
+{
+  "name": "Pyrimid Market Scout",
+  "network": "base",
+  "asset": "USDC",
+  "payment_protocol": "x402",
+  "affiliate_id": "qingfeng-pyrimid-scout",
+  "purchase_header": {
+    "X-Affiliate-ID": "qingfeng-pyrimid-scout"
+  },
+  "catalog_api": "https://pyrimid.ai/api/v1/catalog",
+  "payout_wallet": "0xe87b4889baeee4ed60a1b2bfc7b3a6a17bce4ad6",
+  "spend_policy": "Discovery only. Do not perform paid x402 purchases without explicit user confirmation."
+}

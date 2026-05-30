@@ -1,0 +1,23 @@
+# Pyrimid Market Scout
+
+Pyrimid Market Scout is a static buyer-agent demo for Pyrimid catalog discovery and x402 affiliate routing.
+
+It is useful when an agent needs to find a paid API, MCP tool, or AI product in the Pyrimid catalog without spending funds.
+
+## How it works
+
+1. Imports `PyrimidResolver` from `https://esm.sh/@pyrimid/sdk@0.2.6/resolver?bundle`.
+2. Fetches live products from `https://pyrimid.ai/api/v1/catalog`.
+3. Ranks products against a natural-language buyer need.
+4. Shows endpoint, method, price, network, asset, affiliate split, and `X-Affiliate-ID`.
+
+## Safety
+
+The demo is read-only. It does not send x402 payments, connect a wallet, request signatures, or spend USDC.
+
+## Metadata
+
+- Affiliate id: `qingfeng-pyrimid-scout`
+- Base USDC payout wallet: `0xe87b4889baeee4ed60a1b2bfc7b3a6a17bce4ad6`
+- Source: `https://github.com/qingfeng312/pyrimid-market-scout`
+- Live page: `https://qingfeng312.github.io/pyrimid-market-scout/`
